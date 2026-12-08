@@ -1,12 +1,11 @@
-### Hi, I'm Henry 👋
+### Hi, I'm Henry 
 
 Business student at **Fordham University's Gabelli School of Business** (Business Administration, Finance concentration, Class of 2029). I build Python tools for equity research, valuation, and options analysis, using real market and SEC data.
 
-- 🔭 Currently building: an automated stock research pipeline (S&P 500 screening → SEC EDGAR analysis → news synthesis → email alerts), now with a backtester that tracks its picks against SPY
-- 📊 Latest case study: [CF Industries normalized DCF](https://github.com/Hmelconian21/dcf-model/tree/main/cf-industries): a reverse DCF showing the market prices a cyclical nitrogen producer at 2018-level margins, plus a nitrogen market tracker
-- 🌱 Currently learning: SQL
-- 🧠 Interests: fintech, applied AI in finance, derivatives, portfolio risk
-- 🎓 LSE Summer School: AI for Business, Strategy & Governance (2026)
+- Currently building: an automated stock research pipeline (S&P 500 screening → SEC EDGAR analysis → news synthesis → email alerts), now with a backtester that tracks its picks against SPY
+- Latest case study: [CF Industries normalized DCF](https://github.com/Hmelconian21/dcf-model/tree/main/cf-industries): a reverse DCF showing the market prices a cyclical nitrogen producer at 2018-level margins, plus a nitrogen market tracker
+- Currently learning: SQL
+- Interests: fintech, applied AI in finance, derivatives, portfolio risk
 
 **Featured projects**
 
